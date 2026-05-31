@@ -1,0 +1,27 @@
+2026-05-31 11:54:49,947 INFO [test_01_login.py(test_01_login_success:27)] - 登录结果:Logged In Successfully
+2026-05-31 11:54:59,853 INFO [test_01_login.py(test_02_login_fail_name_error:38)] - 登录结果:Your username is invalid!
+2026-05-31 12:00:14,429 ERROR [test_01_ex_login.py(test_01_login:38)] - 测试执行过程中发生异常: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6b58d1e35+2e8d45]
+	chromedriver!GetHandleVerifier [0x7ff6b55fe6c0+155d0]
+	chromedriver!(No symbol) [0x7ff6b534d57d]
+	chromedriver!(No symbol) [0x7ff6b53a767e]
+	chromedriver!(No symbol) [0x7ff6b53a798c]
+	chromedriver!(No symbol) [0x7ff6b53f80c7]
+	chromedriver!(No symbol) [0x7ff6b53f4c63]
+	chromedriver!(No symbol) [0x7ff6b5399d58]
+	chromedriver!(No symbol) [0x7ff6b539ac43]
+	chromedriver!GetHandleVerifier [0x7ff6b58fdab9+3149c9]
+	chromedriver!GetHandleVerifier [0x7ff6b58f802b+30ef3b]
+	chromedriver!GetHandleVerifier [0x7ff6b591c872+333782]
+	chromedriver!GetHandleVerifier [0x7ff6b561b785+32695]
+	chromedriver!GetHandleVerifier [0x7ff6b56242bc+3b1cc]
+	chromedriver!GetHandleVerifier [0x7ff6b5607f24+1ee34]
+	chromedriver!GetHandleVerifier [0x7ff6b56080b4+1efc4]
+	chromedriver!GetHandleVerifier [0x7ff6b55ebf27+2e37]
+	KERNEL32!BaseThreadInitThunk [0x7ffe36abdbe7+17]
+	ntdll!RtlUserThreadStart [0x7ffe37a25a4c+2c]
+
+2026-05-31 12:01:03,783 ERROR [test_01_ex_login.py(test_01_login:38)] - 测试执行过程中发生异常: name 'Success' is not defined
+2026-05-31 12:01:12,700 ERROR [test_01_ex_login.py(test_01_login:38)] - 测试执行过程中发生异常: name 'Success' is not defined
+2026-05-31 12:01:23,214 ERROR [test_01_ex_login.py(test_01_login:38)] - 测试执行过程中发生异常: name 'Success' is not defined

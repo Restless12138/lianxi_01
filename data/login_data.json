@@ -1,0 +1,17 @@
+[
+  {
+    "username": "student",
+    "password": "Password123",
+    "expect": "Success"
+  },
+  {
+    "username": "sssss",
+    "password": "Password123",
+    "expect": "username is invalid"
+  },
+  {
+    "username": "student",
+    "password": "P123456",
+    "expect": "password is invalid"
+  }
+  ]
